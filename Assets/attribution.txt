@@ -1,0 +1,13 @@
+FBX:
+Low Poly Spaceships - Funky Galaxy
+Mother Spaceship - TigerNDV
+Meteorite - sebyseb
+Missile FBX - Gunnar Correa
+Door - Mehdi Shahsavan
+
+SFX:
+Small Laser - djfroyd
+Big Laser - bubaproducer
+Mothership Explosion - Anomaex
+Button Click - JohanDeecke
+Missile Explosion - cydon
